@@ -1,0 +1,138 @@
+h1 {
+    font-size: 30px;
+    color: rgb(66, 100, 100);;
+}
+h2 {
+    color: rgb(53, 52, 52);
+    font-size: 20px;
+}
+hr {
+    width: 50%;
+    margin: auto;
+}
+
+.text-contenue {
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.hygiène-soins-informations-row {
+    display: flex;
+    flex-direction: row;
+}
+.hygiène-soins-informations-row img {
+    height: auto;
+    width: 50vw;
+}
+.text-contenue p {
+    text-align: justify;
+    line-height: 30px;
+
+}
+.hygiène-soins {
+    overflow: hidden;
+    padding-top: 20px;
+   background-color: white;
+}
+.catégories-hygiène-soins {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 10px;
+
+}
+.catégories-hygiène-soins a {
+    text-decoration: none;
+    color: rgb(66, 100, 100);
+}
+.catégories-hygiène-soins div {
+    box-shadow: 2px 2px 2px 2px rgb(66, 100, 100);
+}
+
+.img-savon {
+    height: auto ;
+    width: 300px;
+}
+.button-2 {
+    height:20px;
+    width: 80px;
+    font-family: monospace;
+    font-size: 15px;
+    color: white;
+    background-color: rgb(66, 100, 100);
+    border-radius: 1ch;
+    border: none ;
+}
+
+#collection-savon-wrap {
+    display: flex;
+    flex-wrap: wrap; /*distribuer mes éléments*/
+    justify-content: center;
+}
+#collection-savon-wrap article {
+    padding: 25px ;
+}
+#collection-shampoing-wrap {
+    display: flex;
+    flex-wrap: wrap; /*distribuer mes éléments*/
+    justify-content: center;
+}
+#collection-shampoing-wrap article {
+    padding: 25px ;
+}
+#collection-soin-wrap {
+    display: flex;
+    flex-wrap: wrap; /*distribuer mes éléments*/
+    justify-content: center;
+}
+#collection-soin-wrap article {
+    padding: 25px ;
+}
+#nos-semences {
+    display: flex;
+    flex-wrap: wrap; /*distribuer mes éléments*/
+    justify-content: center;
+}
+#nos-semences article {
+    padding: 25px ;
+}
+#accessoires-de-jardinages {
+    display: flex;
+    flex-wrap: wrap; /*distribuer mes éléments*/
+    justify-content: center;
+}
+#accessoires-de-jardinages article {
+    padding: 25px ;
+}
+
+.promo {
+    text-decoration: line-through rgb(210, 30, 30) solid 2px;
+}
+/*---------------*/
+.demaquillage-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.block-astuces p {
+    text-align: justify;
+    line-height: 30px;
+    margin-left: 16%;
+    margin-right: 16%;
+}
+
+.astuces-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.astuces-wrap div {
+    margin: 20px;
+}
+
+.img-astucesdiy {
+    height: auto;
+    width: 400px;
+}
+

@@ -1,0 +1,133 @@
+.slider {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    top: 0;
+    
+    
+ }
+ .img-box-slide {
+    overflow: hidden;
+    position: relative;
+    height: 500px;
+ }
+ .img-box-slide-bg { /***********pour chaque image*/
+    opacity: 0.6;
+    position: absolute;
+    left: 0;
+    top:0;
+    width: 100%;
+    z-index: -1;
+    height: auto;
+    
+}
+/* animation */
+
+.frame {
+    overflow: hidden; 
+}
+.frame .frame-2 {
+    position: relative;
+    width: 400%;
+    margin: 0;
+    left: 0;
+    animation: lide 24s ease infinite;
+}
+.frame .frame-2 section {
+    width: 25%;
+    float: left;
+    z-index: 0;
+}
+@keyframes lide {
+    0% {
+      transform: translateX(0%);
+    }
+    
+    12.5% {
+      transform: translateX(0%);
+    }
+    
+    25% {
+      transform: translateX(-25%);
+    }
+    
+    37.5% {
+      transform: translateX(-25%);
+    }
+    
+    50% {
+      transform: translateX(-50%);
+    }
+    
+    62.5% {
+      transform: translateX(-50%);
+    }
+    
+    75% {
+      transform: translateX(-75%);
+    }
+    
+    87.5% {
+      transform: translateX(-75%);
+    }
+    
+    99% {
+      transform: translateX(-75%);
+    }
+    
+    100% {
+      transform: translateX(0);
+    }
+    
+  }
+ /* nos-actions*/
+ .img-box-content {
+    margin-top: 150px;
+    z-index: 1;
+   
+    
+ }
+ .nos-actions {
+   
+    font-weight: bolder;
+    font-size: 50px;
+    color:  rgb(1, 38, 41) ;
+    
+ }
+ .nos-actions-2 {
+    font-size: 20px ;
+    color: rgb(1, 38, 41);
+
+ }
+ .défilement2 hr {
+    border : solid 2px rgb(1, 38, 41);
+    width: 25%;
+}
+.défilement1 hr {
+  border : solid 2px rgb(1, 38, 41);
+  width: 25%;
+}
+
+/*animation de chaque article */
+
+.img-savon {
+  transition: transform .1s;
+}
+.img-savon:hover{
+  -ms-transform: scale(1.5); /* IE 9 */
+  -webkit-transform: scale(1.5); /* Safari 3-8 */
+  transform: scale(1.5);
+}
+/*animation de footer-center */
+
+.footer_center_bottom a {
+  -webkit-transition:  scale(1.5);;
+  transition:  scale(1.5);;
+}
+.footer_center_bottom a:hover {
+  color: rgb(66, 100, 100);
+  font-weight: 800;
+  font-size: 20px;
+  
+}
+

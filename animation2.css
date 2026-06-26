@@ -1,0 +1,72 @@
+
+/*liste opacity propriétés*/
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 20px;    
+  border: none;
+  outline: none;
+  color: black;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white; /*fond de la liste déroulante*/
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown:hover .dropbtn {
+  color:  rgb(1, 38, 41);
+  font-weight: 1000;
+  
+}
+
+.dropdown-content a:hover {
+  background-color: rgb(226, 251, 253);
+  color: rgb(1, 38, 41);
+  font-weight: bolder;
+
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+/*************** animation rectangle ***************/
+
+.rectangle {
+  height:60px;
+  width:50%;
+  background-color:  rgb(226, 251, 253);
+  opacity:0.5;
+  margin: auto;
+  padding-top: 25px;
+
+}
+.rectangle {
+  animation-name: heartbeat;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+@keyframes heartbeat {
+  0%    { width: 25%; }
+  50%   { width: 50%; }
+  100%  { width: 25%px; }
+}
+#hr-anime {
+  animation-name: heartbeat;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}

@@ -1,0 +1,374 @@
+* {
+    margin: none;
+    padding: none;
+}
+
+html { scroll-behavior: smooth; 
+}
+body {
+    width: 99%;
+    text-align: center;
+    font-family: monospace;
+    font-size: 16px;
+    height: auto;
+    overflow-block: hidden;
+}
+
+/* DEBUT HEADER*
+-----------------------------
+/* info en_tête*/
+.en_tête {
+    background-color: rgb(66, 100, 100);
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px;
+
+}
+
+.v-line {
+    height: 40px;
+    width: 2px;
+    border-width: 0;
+    color: #000;
+    background-color: #000;
+    top: 0;
+    left: 0;
+}
+
+/*END EN-TETE*
+------------------------------
+* INFOR HEADER_ROW*/
+.logo-icône1 {
+    height: auto;
+    width: 300px;
+}
+
+.header_row {
+    background-color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.searchbar {
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    width: 200%;
+    border: none;
+    background-color: rgb(241, 255, 243);
+
+
+}
+
+.div_searchbar {
+    padding: 20px;
+    width: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+}
+
+.div_searchbar div {
+    padding: 10px;
+}
+
+.icône-loupe {
+    width: 30px;
+    height: 30px;
+}
+
+.searchbar {
+    position: relative;
+}
+
+.button-loupe {
+    border: none;
+    background-color: white;
+    width: 0;
+    margin: 0;
+    padding: 0;
+    height: 0;
+    position: absolute;
+    left: 90%;
+    margin-right: 40px;
+    z-index: 0;
+    top: 45px;
+}
+
+.login {
+    position: absolute;
+    z-index: 0;
+    left: 105%;
+    margin-top: 7px;
+}
+
+
+
+/* end header_row
+------------------- 
+* info liste_opacity*/
+
+.liste_opacity {
+    background-color: rgba(241, 255, 243, 0.5);
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+/*rgba(255, 255, 255, 0.5)*/
+.liste_bar_navig {
+    display: flex;
+    flex-direction: row;
+    /* mitsivalana ny ao anatiny */
+    list-style: none;
+    /* manala puce an'ilay ul */
+    align-items: center;
+    /* tsy aiko raha marina */
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.liste_bar_navig a {
+    color: black;
+    text-decoration: none;
+    /*manala ligne anle lien*/
+    padding: 20px;
+}
+
+/*******saut*/
+.saut {
+    margin-top: 30px;
+}
+
+/* end liste_opacity 
+end HEADER *
+
+ /* info footer_mouvement*/
+.footer_mouvement {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    margin-top: 20px;
+    top: 0;
+
+}
+
+.footer_mouvement_column {
+    overflow: hidden;
+    position: relative;
+    height: auto;
+
+}
+
+.demo-bg {
+    opacity: 0.5;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: auto;
+}
+
+.demo-content {
+    position: relative;
+    height: auto;
+}
+
+.text {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+    line-height: 30px;
+    text-align: center;
+    height: auto;
+}
+
+.newsletter {
+    display: flex;
+    flex-direction: row;
+}
+
+/* info contactez_nous*/
+.contactez_nous_row {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+
+.contactez_nous_row .div {
+    padding: 40px;
+}
+
+.contactez_nous_row .newsletter {
+    width: 400px;
+    padding: 20px;
+    color: rgb(2, 2, 66);
+    font-weight: bolder;
+}
+
+.email {
+    height: 50px;
+    width: 400px;
+    border-radius: 1ch;
+    background-color: white;
+    border: none;
+}
+
+button {
+
+    height: 50px;
+    width: 150px;
+    font-weight: bolder;
+    font-family: monospace;
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 2px;
+    border-radius: 1ch;
+    /* arrondir le bord de rectangle*/
+    border: none;
+    background-color: rgb(66, 100, 100);
+    border: 4px double #ffffff;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button .button {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+
+button .button:after {
+    content: "\00bb";
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #09ad09;
+}
+
+button:hover .button {
+    padding-right: 25px;
+}
+
+button:hover .button:after {
+    opacity: 1;
+    right: 0;
+}
+
+/* End contactez_nous*
+------------------------------
+
+/* info footer_top_row*/
+
+
+.footer_top_row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: auto;
+}
+
+.footer_top_row div {
+    padding: 30px;
+}
+
+.footer_top_row .icône {
+    width: 40px;
+    height: 40px;
+}
+
+.footer_top_row .icône_2 {
+    width: 80px;
+    height: 70px;
+}
+
+/* end footer_top row 
+  --------------------------------
+
+
+/* info footer_bottom */
+
+.footer_center {
+    background-color: rgb(241, 255, 243);
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.icône_3 {
+    width: 40px;
+    height: auto;
+}
+
+.icône_row a {
+    text-decoration: none;
+    padding: 20px;
+}
+
+
+.footer_center_bottom ul li a {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    line-height: 30px;
+}
+
+.footer_center_bottom .logo-icône {
+    height: 100px;
+    width: 200px;
+}
+
+.footer_center_bottom ul li {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+/* end footer_center*
+---------------------------
+debut footer_top */
+
+.footer_back {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(66, 100, 100);
+    overflow: hidden;
+}
+
+.font_vola {
+    height: 50px;
+    width: px;
+
+}
+.back-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    text-align: center;
+    cursor: pointer;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-weight: 600;
+    text-transform: uppercase;
+    background: rgba(109, 117, 113, 0.7);
+    z-index: 9;
+   
+}
+
