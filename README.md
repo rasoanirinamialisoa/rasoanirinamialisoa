@@ -1,22 +1,24 @@
-# Portfolio HTML & CSS
+# Site Statique HTML & CSS
 
-Premier projet de portfolio développé en HTML et CSS pur.
+Premier projet développé en HTML et CSS pur.
 
-## 📖 Description
+## Description
 
-Ce projet est un site web statique présentant un portfolio personnel. Il a été conçu pour mettre en pratique les bases du développement web, notamment :
+Ce projet est un site vitrine dédié à la vente de produits écologiques. Il présente les différents produits, leurs caractéristiques ainsi que les informations nécessaires pour les clients.
 
-- La structure HTML
-- La mise en page avec CSS
-- Le responsive design
-- Les animations et effets visuels simples
+L'objectif de ce projet est de mettre en pratique les bases du développement web avec HTML et CSS sans utiliser de framework ou de bibliothèque externe.
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
 - HTML5
 - CSS3
 
-## 🚀 Installation et utilisation
+## Technologies utilisées
+
+- HTML5
+- CSS3
+
+## Installation et utilisation
 
 ### 1. Cloner le projet
 
@@ -30,7 +32,7 @@ Ouvrez le fichier `index.html` dans votre navigateur web.
 
 Aucune installation ni dépendance n'est nécessaire.
 
-## 📂 Structure du projet
+## Structure du projet
 
 ```text
 ├── index.html
@@ -40,14 +42,14 @@ Aucune installation ni dépendance n'est nécessaire.
 └── README.md
 ```
 
-## 🎯 Objectifs du projet
+## Objectifs du projet
 
 - Découvrir les fondamentaux du développement web
 - Créer une interface utilisateur responsive
 - Apprendre à structurer une page web avec HTML
 - Maîtriser la mise en forme avec CSS
 
-## 👨‍💻 Auteur
+## Auteur
 
 **Mialisoa Lisa RASOANIRINA**
 
